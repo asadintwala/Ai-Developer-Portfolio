@@ -60,13 +60,12 @@ const EXPERIENCE = [
     title: 'Jr. AI/ML Developer',
     company: 'WebOsmotic Pvt Ltd',
     location: 'Surat, Gujarat',
-    period: 'Jun 2025 – Present',
+    period: 'Jun 2025 – Oct 2026',
     current: true,
     bullets: [
       'Narad (TPRM Platform): Built 4 production, SQS-triggered AWS Lambda microservices powering core enterprise AI for TPRM/GRC, automating control question generation, recommendation, and evidence testing for SOC 2 / ISO 27001 / VAPT audits.',
-      'Engineered Hybrid RAG control-evaluation engine (Amazon Bedrock + Claude, Milvus vector search, VoyageAI embeddings, hybrid ANN+BM25+RRF retrieval) delivering auditor-grade verdicts with rationale and exact page citations.',
+      'Worked on Hybrid RAG control-evaluation engine (Amazon Bedrock + Claude, Milvus vector search, VoyageAI embeddings, hybrid ANN+BM25+RRF retrieval) delivering auditor-grade verdicts with rationale and exact page citations.',
       'Hardened production pipeline with LLM prompt guardrails, structured JSON schema outputs with tenacity backoff retries, and re-architected retrieval to eliminate cross-company result drift.',
-      'Delivered end-to-end cloud infrastructure — configured async concurrent multi-control processing (asyncio + semaphores), STS assumed IAM roles, and keyless OIDC GitHub Actions CI/CD pipelines.',
       'Odoo AI Voice Agent (Client: Germany Real Estate Sector): Engaged directly with client to scope and deliver AI-driven voice automation for lead classification & appointment booking across text and voice, removing manual scheduling by 90%.',
       'Engineered Meddy — a Clinical AI Pipeline automating extraction & analysis of medical reports (DICOM, X-rays, PDFs), cutting AI hallucinations by 90% and manual interpretation time by 80%.',
       'Built an MCP server in Python (FastMCP + Next.js) unifying Notion, Slack, Gmail, and Google Calendar, wrapping official SDKs as MCP tools for Gemini dynamic tool execution.',
@@ -440,8 +439,8 @@ function App() {
       <nav
         id="nav"
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
-            ? 'bg-white/90 backdrop-blur-md shadow-[0_1px_3px_rgba(0,0,0,0.06)]'
-            : 'bg-transparent'
+          ? 'bg-white/90 backdrop-blur-md shadow-[0_1px_3px_rgba(0,0,0,0.06)]'
+          : 'bg-transparent'
           }`}
       >
         <div className="max-w-6xl mx-auto px-6 py-4">
@@ -461,8 +460,8 @@ function App() {
                   key={item}
                   onClick={() => scrollTo(item.toLowerCase())}
                   className={`nav-link text-[13px] font-medium tracking-wide uppercase transition-colors ${activeSection === item.toLowerCase()
-                      ? 'text-slate-900 active'
-                      : 'text-slate-400 hover:text-slate-700'
+                    ? 'text-slate-900 active'
+                    : 'text-slate-400 hover:text-slate-700'
                     }`}
                 >
                   {item}
@@ -723,10 +722,10 @@ function App() {
 
                     {/* Step circle */}
                     <div className={`w-10 h-10 rounded-full flex items-center justify-center font-bold text-xs border-2 transition-all duration-300 relative z-10 ${isActive
-                        ? 'border-blue-600 bg-blue-50 text-blue-600 shadow-sm shadow-blue-100 ring-4 ring-blue-50 timeline-step-pulse scale-110'
-                        : isPassed
-                          ? 'border-blue-600 bg-blue-600 text-white'
-                          : 'border-slate-200 bg-white text-slate-400 hover:border-slate-300'
+                      ? 'border-blue-600 bg-blue-50 text-blue-600 shadow-sm shadow-blue-100 ring-4 ring-blue-50 timeline-step-pulse scale-110'
+                      : isPassed
+                        ? 'border-blue-600 bg-blue-600 text-white'
+                        : 'border-slate-200 bg-white text-slate-400 hover:border-slate-300'
                       }`}>
                       {isActive ? <Briefcase size={14} /> : String(stepIdx + 1).padStart(2, '0')}
                     </div>
@@ -834,8 +833,8 @@ function App() {
                 <div
                   key={idx}
                   className={`group project-card rounded-xl border overflow-hidden transition-all duration-300 flex flex-col ${isExpanded
-                      ? 'bg-white border-slate-200 shadow-sm'
-                      : 'bg-stone-50 border-slate-100 hover:border-slate-200 hover:bg-white hover:shadow-sm'
+                    ? 'bg-white border-slate-200 shadow-sm'
+                    : 'bg-stone-50 border-slate-100 hover:border-slate-200 hover:bg-white hover:shadow-sm'
                     }`}
                 >
                   {/* Image / Placeholder */}
@@ -897,8 +896,8 @@ function App() {
 
                       {/* Interactive Toggle Icon */}
                       <div className={`w-8 h-8 rounded-lg flex items-center justify-center transition-all duration-300 flex-shrink-0 ${isExpanded
-                          ? 'bg-slate-800 text-white rotate-180'
-                          : 'bg-slate-100/80 text-slate-400 group-hover:bg-slate-200 group-hover:text-slate-800 group-hover:scale-110'
+                        ? 'bg-slate-800 text-white rotate-180'
+                        : 'bg-slate-100/80 text-slate-400 group-hover:bg-slate-200 group-hover:text-slate-800 group-hover:scale-110'
                         }`}>
                         {isExpanded ? <ChevronUp size={16} /> : <ChevronDown size={16} className="group-hover:translate-y-0.5 transition-transform" />}
                       </div>
@@ -1127,10 +1126,10 @@ function App() {
                 <div className="bg-white rounded-xl p-5 shadow-sm border border-slate-100">
                   <span
                     className={`inline-block text-[11px] font-semibold px-2.5 py-1 rounded-full mb-3 ${phase.color === 'amber'
-                        ? 'text-amber-700 bg-amber-50'
-                        : phase.color === 'blue'
-                          ? 'text-blue-700 bg-blue-50'
-                          : 'text-emerald-700 bg-emerald-50'
+                      ? 'text-amber-700 bg-amber-50'
+                      : phase.color === 'blue'
+                        ? 'text-blue-700 bg-blue-50'
+                        : 'text-emerald-700 bg-emerald-50'
                       }`}
                   >
                     {phase.period}
